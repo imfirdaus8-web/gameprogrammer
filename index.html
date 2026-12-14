@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nugas Mulu 3D</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+<div id="app">
+  <div id="scene">
+    <div class="hud">
+      <div class="st"><b>Waras</b><div class="bar"><i id="bw" style="background:var(--mint)"></i></div></div>
+      <div class="st"><b>Kopi</b><div class="bar"><i id="bk" style="background:var(--kuning)"></i></div></div>
+      <div class="st"><b>Gaji</b><span id="skor">0</span></div>
+      <div id="tl"></div>
+    </div>
+    <div class="bub" id="b-dito"></div>
+    <div class="bub" id="b-bram"></div>
+    <div class="bub" id="b-sinta"></div>
+  </div>
+  <section id="term" aria-label="Terminal">
+    <div id="out" aria-live="polite"></div>
+    <label class="line"><span id="ps">dito@kantor:~$</span><input id="in" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" aria-label="Ketik perintah"></label>
+  </section>
+</div>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>
